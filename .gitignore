@@ -7,3 +7,7 @@
 !Dockerfile*
 !*.sh
 !photo_organizer/
+!.claude/
+!.claude/hooks/
+!.claude/hooks/*.sh
+!.claude/settings.json
